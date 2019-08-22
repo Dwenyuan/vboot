@@ -234,7 +234,7 @@ static int host_get_platform_version(void)
 
 	/* Result should be 'revN' */
 	if (strncmp(result, STR_REV, strlen(STR_REV)) == 0)
-		rev = strtol(result + strlen(STR_REV), NULL, 0);
+		rev = (int)strtol(result + strlen(STR_REV), NULL, 0);
 	VB2_DEBUG("Raw data = [%s], parsed version is %d\n", result, rev);
 
 	free(result);
