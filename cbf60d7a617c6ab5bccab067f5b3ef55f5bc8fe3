@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9d749a2_48e09460",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000196
+      },
+      "writtenOn": "2021-12-19T10:13:39Z",
+      "side": 1,
+      "message": "1.  What macOS version?\n2.  What is the error?\n3.  How do you fix it?",
+      "revId": "cbf60d7a617c6ab5bccab067f5b3ef55f5bc8fe3",
+      "serverId": "b08889c0-1fd2-4901-800c-8cbc5bd2cb46"
+    }
+  ]
+}
