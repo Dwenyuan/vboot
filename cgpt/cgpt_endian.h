@@ -9,6 +9,15 @@
 // Newer distros already have this. For those that don't, we add it here.
 #if !defined(HAVE_MACOS) && !defined(__FreeBSD__)
 #include <endian.h>
+#elif defined(HAVE_MACOS)
+#include <libkern/OSByteOrder.h>
+#include <machine/endian.h>
+#define __BYTE_ORDER BYTE_ORDER
+#define __LITTLE_ENDIAN LITTLE_ENDIAN
+#define __BIG_ENDIAN BIG_ENDIAN
+#define __bswap_16(x) OSSwapInt16 (x)
+#define __bswap_32(x) OSSwapInt32 (x)
+#define __bswap_64(x) OSSwapInt64 (x)
 #elif defined(__FreeBSD__)
 #include <sys/endian.h>
 #endif
