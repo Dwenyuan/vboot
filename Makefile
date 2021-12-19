@@ -252,7 +252,7 @@ ifneq ($(filter-out 0,${COV}),)
   COV_INFO = ${BUILD}/coverage.info
 endif
 
-ifdef HAVE_MACOS
+ifeq ($(shell uname -s), Darwin)
   CFLAGS += -DHAVE_MACOS -Wno-deprecated-declarations
 endif
 
