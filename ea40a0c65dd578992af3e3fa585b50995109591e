@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84eaa546_000a7345",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-10T03:39:48Z",
+      "side": 1,
+      "message": "Please submit to chromium.org. This is a read-only mirror.",
+      "revId": "ea40a0c65dd578992af3e3fa585b50995109591e",
+      "serverId": "b08889c0-1fd2-4901-800c-8cbc5bd2cb46"
+    }
+  ]
+}
